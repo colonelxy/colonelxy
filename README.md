@@ -35,14 +35,14 @@
     <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
   </a>
+    <a href="https://solana.com/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/solana/9945FF" alt="solana" width="40" height="40"/>
+  </a>
   <a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="rust" width="40" height="40"/>
   </a>
   <a href="https://www.anchor-lang.com/" target="_blank" rel="noreferrer">
     <img src="https://img.icons8.com/ios-filled/50/000000/anchor.png" alt="anchor" width="40" height="40"/>
-  </a>
-  <a href="https://solana.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/solana/9945FF" alt="solana" width="40" height="40"/>
   </a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
