@@ -10,19 +10,19 @@
 
 - 🔭 I’m currently working on **TranscriptED**
 
-- 🌱 I’m currently learning **React, Next JS, Solidity, Foundry, Blockchain**
+- 🌱 I’m currently learning **Rust, Solana, DeFi, Agents, RWA**
 
 - 🤝 I’m looking for help with **Smart Contract Security**
 
 - 📝 I regularly write articles on LinkedIn [linkedin.com/colonelxy](linkedin.com/colonelxy)
 
-- 💬 Give me challenging projects on **Web3 Security**
+- 💬 Give me challenging projects on **Securing DefF, Agents, RWA**
 
 - 📫 Want to reach out? **harold2@proton.me**
 
 - 📄 Know about my experiences [My Profile](https://harold-portfolio.netlify.app)
 
-- ⚡ Fun fact **I use React though I rarely react**
+- ⚡ Fun fact **I work in DeFi though I AM not defiant**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
